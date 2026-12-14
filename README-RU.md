@@ -41,7 +41,7 @@ AI Diagnostic Platform — независимый научно-инженерн�
 Обзор инфраструктуры Kafka, состояния групп потребителей,
 доступности телеметрии и результатов диагностики.
 
-![Engineering Cockpit](media/engineering-cockpit-level-1.png)
+![Engineering Cockpit](https://raw.githubusercontent.com/AI-Diagnostic-Platform/Overview/main/media/engineering-cockpit-level-1.png?v=3)
 
 ### Уровень 2 — Live Topology
 
