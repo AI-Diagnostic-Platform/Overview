@@ -1,2 +1,51 @@
-# Overview
-Evidence-based diagnostics for distributed systems.
+# AI Diagnostic Platform — MVP 1.0
+
+[Русская версия](README-RU.md)
+
+**Evidence-based diagnostics for distributed systems.**
+
+AI Diagnostic Platform is an independent engineering and research project focused on the diagnosis of complex technical systems. The current MVP focuses on Apache Kafka infrastructure and connected applications.
+
+## Beyond monitoring
+
+Monitoring provides information about system behavior. Diagnostics investigates observed events, their interconnections and possible causes.
+
+The platform separates verification of an observed event from verification of its cause. Diagnostic conclusions must not go beyond what the available evidence supports.
+
+## Engineering principles
+
+- **Contract-Driven Telemetry:** formalized requirements for diagnostic data.
+- **Metric Coverage:** assessment of data availability and sufficiency.
+- **Diagnostic Core:** deterministic analysis based on formalized rules and factual data.
+- **Event Verification and Cause Verification:** independent verification of observed phenomena and their possible causes.
+
+## MVP capabilities
+
+- Apache Kafka connectivity and Prometheus integration.
+- Engineering Cockpit, live topology and detailed consumer-group analysis.
+- Autonomous diagnostic sessions, event history and reports.
+- Diagnostic cases, engineering review and results export.
+
+The current MVP produces diagnostic conclusions without external AI services or large language models. Their integration is a subject of future research.
+
+## Research and methodology
+
+The project seeks to investigate facts in their interconnections, change and development. Its research program addresses objective diagnostic criteria, data sufficiency, causal relationships, temporal boundaries of investigation, contradictions, formalization of knowledge, and the integration of neural networks into deterministic diagnostic architectures.
+
+An overarching research direction is the algorithmic formalization of the dialectical method of cognition. Reproducible experiments and independent engineering evaluation are essential to testing the proposed methods and establishing their limits.
+
+## Independent testing and collaboration
+
+Software engineers, system architects, DevOps and SRE specialists, distributed-systems specialists and researchers are invited to participate in independent testing and professional discussion.
+
+The MVP distribution and full documentation are available to invited participants through a separate private repository. Access can be requested directly from the author.
+
+## Author
+
+**Ruslans Alijevs — Software Engineer**  
+Platform concept and methodology author, software architect and developer.  
+Riga, Latvia
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/ruslans-alijevs-6a62a72ab/)
+
+© 2026 Ruslans Alijevs. All rights reserved.
