@@ -6,6 +6,8 @@
 
 AI Diagnostic Platform is an independent engineering and research project focused on the diagnosis of complex technical systems. The current MVP focuses on Apache Kafka infrastructure and connected applications.
 
+![Welcome Screen](media/welcome-screen.png)
+
 ## Beyond monitoring
 
 Monitoring provides information about system behavior. Diagnostics investigates observed events, their interconnections and possible causes.
@@ -28,6 +30,25 @@ The platform separates verification of an observed event from verification of it
 
 The current MVP produces diagnostic conclusions without external AI services or large language models. Their integration is a subject of future research.
 
+## Platform interface
+
+### Level 1 — Engineering Cockpit
+System-wide overview of Kafka infrastructure, consumer lag,
+telemetry availability and diagnostic status.
+
+![Engineering Cockpit](media/engineering-cockpit-level-1.png)
+
+### Level 2 — Live Topology
+Investigation of relationships between topics, partitions,
+consumer groups and individual consumers.
+
+![Live Topology](media/live-topology-level-2.png)
+
+### Level 3 — Deep Consumer Analysis
+Detailed analysis of consumer-group behavior, application
+processing metrics and evidence-based diagnostic conclusions.
+
+![Deep Consumer Analysis](media/deep-consumer-analysis-level-3.png)
 ## Research and methodology
 
 The project seeks to investigate facts in their interconnections, change and development. Its research program addresses objective diagnostic criteria, data sufficiency, causal relationships, temporal boundaries of investigation, contradictions, formalization of knowledge, and the integration of neural networks into deterministic diagnostic architectures.
