@@ -8,6 +8,10 @@ AI Diagnostic Platform is an independent engineering and research project focuse
 
 ![Welcome Screen](media/welcome-screen.png)
 
+## Product teaser
+
+[▶ Watch the product teaser on LinkedIn](https://lnkd.in/p/dNiSqdNr)
+
 ## Beyond monitoring
 
 Monitoring provides information about system behavior. Diagnostics investigates observed events, their interconnections and possible causes.
