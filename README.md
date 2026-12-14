@@ -40,7 +40,7 @@ The current MVP produces diagnostic conclusions without external AI services or 
 System-wide overview of Kafka infrastructure, consumer lag,
 telemetry availability and diagnostic status.
 
-![Engineering Cockpit](media/engineering-cockpit-level-1.png)
+![Engineering Cockpit](https://raw.githubusercontent.com/AI-Diagnostic-Platform/Overview/main/media/engineering-cockpit-level-1.png?v=3)
 
 ### Level 2 — Live Topology
 Investigation of relationships between topics, partitions,
