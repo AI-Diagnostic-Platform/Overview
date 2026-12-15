@@ -40,9 +40,13 @@ The current MVP produces diagnostic conclusions without external AI services or 
 System-wide overview of Kafka infrastructure, consumer lag,
 telemetry availability and diagnostic status.
 
-![Engineering Cockpit](https://raw.githubusercontent.com/AI-Diagnostic-Platform/Overview/main/media/engineering-cockpit-level-1.png?v=3)
+![Engineering Cockpit](media/Engineering-Cockpit-original-stitched.png)
 
 ### Level 2 — Live Topology
+
+#### Live Topology — detail view
+![Live Topology](media/Live_Topology.png)
+
 Investigation of relationships between topics, partitions,
 consumer groups and individual consumers.
 
@@ -60,6 +64,8 @@ The project seeks to investigate facts in their interconnections, change and dev
 An overarching research direction is the algorithmic formalization of the dialectical method of cognition. Reproducible experiments and independent engineering evaluation are essential to testing the proposed methods and establishing their limits.
 
 ## Independent testing and collaboration
+
+![MVP Release](media/Release.jpg)
 
 Software engineers, system architects, DevOps and SRE specialists, distributed-systems specialists and researchers are invited to participate in independent testing and professional discussion.
 
