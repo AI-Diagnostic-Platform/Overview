@@ -63,6 +63,13 @@ The project seeks to investigate facts in their interconnections, change and dev
 
 An overarching research direction is the algorithmic formalization of the dialectical method of cognition. Reproducible experiments and independent engineering evaluation are essential to testing the proposed methods and establishing their limits.
 
+### Research publications
+
+**Article 01 — Developing a Mathematical Framework for Dynamic Systems Diagnostics Based on the Formalization of Interactions Between Opposing Processes**
+
+- [English version (PDF)](Research/AI_Diagnostic_Platform_Article_01_EN_v1.1.pdf)
+- [Russian version (PDF)](Research/AI_Diagnostic_Platform_Article_01_RU_v1.1.pdf)
+
 ## Independent testing and collaboration
 
 ![MVP Release](media/Release.jpg)
